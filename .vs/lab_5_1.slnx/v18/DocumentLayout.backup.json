@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7B30BA2B-A5AD-48C9-97B7-1BDA12B6C3A2}|lab_5_1\\lab_5_1.vcxproj|C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\lab_5_1\\lab_5_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{7B30BA2B-A5AD-48C9-97B7-1BDA12B6C3A2}|lab_5_1\\lab_5_1.vcxproj|solutionrelative:lab_5_1\\lab_5_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T21:48:11.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "lab_5_1.cpp",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab_5_1\\lab_5_1\\lab_5_1\\lab_5_1.cpp",
               "RelativeDocumentMoniker": "lab_5_1\\lab_5_1.cpp",
